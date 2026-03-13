@@ -1,0 +1,19 @@
+# Ignorar carpetas de dependencias
+node_modules/
+venv/
+env/
+
+# Ignorar archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Ignorar archivos de configuración sensible (¡Importante!)
+.env
+*.pem
+*.key
+
+# Ignorar compilados o logs
+*.log
+dist/
+build/
+**/__pycache__/
